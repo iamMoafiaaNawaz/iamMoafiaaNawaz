@@ -73,19 +73,16 @@ I enjoy transforming ideas into working solutions through experimentation, probl
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
-
 <p>
 <img src="https://skillicons.dev/icons?i=python,cpp" />
 </p>
 
 ### 🤖 AI / Machine Learning
-
 <p>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
 </p>
 
 ### 🧠 Generative AI & Frameworks
-
 <p>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-6C63FF?style=for-the-badge"/>
@@ -94,13 +91,11 @@ I enjoy transforming ideas into working solutions through experimentation, probl
 </p>
 
 ### ⚙️ Backend & Tools
-
 <p>
 <img src="https://skillicons.dev/icons?i=django,docker,git,github,vscode,jupyter" />
 </p>
 
 ---
-
 <!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
